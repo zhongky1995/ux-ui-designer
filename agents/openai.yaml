@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX/UI 界面设计师"
+  short_description: "把产品构思落实为连贯的内容、画面与交互，在实际原型中完善使用体验"
+  default_prompt: "使用 $ux-ui-designer，继承当前产品目标和有效设计，结合实际内容完善页面与交互；优先在现有页面验证，必要时补关键交互原型。"
