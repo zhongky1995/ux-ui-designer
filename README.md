@@ -30,3 +30,9 @@ git clone https://github.com/zhongky1995/ux-ui-designer.git ~/.codex/skills/ux-u
 | 如何处理窄屏、加载失败和操作恢复 | [布局与显示](references/layout-safety-guardrails.md) · [界面状态](references/ui-state-checklist.md) |
 | 键盘能否完成任务，长文本是否可读 | [可访问性](references/accessibility-review-checklist.md) · [内容与本地化](references/content-localization-checklist.md) |
 | 如何让实现保留已采用的设计 | [设计系统](references/design-system-governance.md) · [页面说明](references/screen-spec-template.md) · [前端交接](references/frontend-handoff-contract.md) |
+
+## 仓库检查
+
+向 `main` 提交代码或发起合并请求时，GitHub Actions 会检查技能元数据、调用名称、仓库内的链接和常见敏感信息。检查结果仅覆盖仓库内容，实际使用体验仍需在界面中验证。
+
+本地复现时，在装有 PyYAML 的 Python 环境中，从仓库根目录运行 `python .github/check_skills.py`。检查读取 Git 已跟踪的文件。技能本身无需安装 PyYAML。
